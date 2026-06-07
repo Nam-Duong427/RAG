@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:xdev.asia)",
+      "Bash(openspec new *)",
+      "Bash(openspec status *)",
+      "Bash(openspec instructions *)",
+      "Skill(superpowers:brainstorming)",
+      "Bash(openspec list *)"
+    ]
+  }
+}
